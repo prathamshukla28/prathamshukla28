@@ -15,22 +15,21 @@
 <p align="center">
   <a href="https://prathamshukla28.github.io"><img src="https://img.shields.io/badge/Portfolio-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/prathamshukla28"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/prathamshuklaaa"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto:prathamshukla2804@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=prathamshukla28&style=for-the-badge&color=0891b2&label=Profile+views" alt="Profile views" />
 </p>
 
-## Hello GitHub Fans 👋
+## AI Engineer — LLMs, RAG & AI Agents
 
-Hi guys, I'm **Pratham Shukla**, an AI engineer at **[@EtharaAI](https://github.com/EtharaAI)** in Gurugram. I build intelligent
-AI systems and developer tools with Python, LLMs, RAG and AI agents, and I have around five years of hands-on
-experience taking models past the notebook and into services people can actually call.
-I also build reverse-engineering and security tooling, so contact me if you're working on something interesting or have questions!
+I'm **Pratham Shukla**, an AI Engineer at **[@EtharaAI](https://github.com/EtharaAI)** in Gurugram, India. I build intelligent AI systems and developer tools with Python, LLMs, RAG and AI agents — with around five years of hands-on experience taking models past the notebook and into tested services people can actually call.
 
-- 🔭 Building **[Trinetra](https://github.com/prathamshukla28/trinetra)**, a CLI that reverse-engineers, audits and rebuilds software
+**Open to AI / ML Engineer roles.** The fastest way to reach me is [email](mailto:prathamshukla2804@gmail.com) or [LinkedIn](https://www.linkedin.com/in/prathamshukla28).
+
+- 🔭 Currently building **[ASUR](https://github.com/prathamshukla28/asur)** (AI content-creation OS) and **[Trinetra](https://github.com/prathamshukla28/trinetra)** (reverse-engineer → audit → rebuild CLI)
 - 🤖 Focus: LLM applications, RAG pipelines, AI agents and automation
 - 🧠 Also: applied ML, MLOps, leak-free and reproducible training
 - 🛠️ Shipping tested FastAPI services in Docker, with CI on GitHub Actions
-- 💼 Open to **AI / ML Engineer** roles
+- 🎬 Engineer by day, creator by night — [@prathamshuklaaa](https://www.instagram.com/prathamshuklaaa) on Instagram
 
 ## 🧰 Tech Stack
 
@@ -62,7 +61,6 @@ I also build reverse-engineering and security tooling, so contact me if you're w
 <p align=center>
 <img align="center" src="/general.svg" alt="general" height="100%" width="100%"><br><br>
 <img align="center" src="/languages.svg" alt="languages" height="100%" width="100%"><br><br>
-<img align="center" src="https://github-trophies.vercel.app/?username=prathamshukla28&theme=algolia&title=MultiLanguage,LongTimeUser,NewUser,Commits,Repositories,PullRequest&column=3&row=2&margin-w=15&margin-h=15&no-frame=true" alt="trophies" height="100%" width="100%"><br><br>
 <img align="center" src="https://streak-stats.demolab.com/?user=prathamshukla28&theme=algolia&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="streak" height="100%" width="100%"><br><br>
 </p>
 
@@ -78,6 +76,7 @@ I also build reverse-engineering and security tooling, so contact me if you're w
 
 - Portfolio: https://prathamshukla28.github.io
 - LinkedIn: https://www.linkedin.com/in/prathamshukla28
+- Instagram: https://www.instagram.com/prathamshuklaaa
 - Email: [prathamshukla2804@gmail.com](mailto:prathamshukla2804@gmail.com)
 
 <p align="center">
